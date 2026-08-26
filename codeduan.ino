@@ -20,7 +20,7 @@ const int LED_YELLOW = 27;
 
 // ---------- Ngưỡng cảnh báo ----------
 const float DISTANCE_THRESHOLD_CM = 20.0;  // vật thể gần hơn -> cảnh báo
-const float TEMP_THRESHOLD_C      = 31.0;  // nhiệt độ cao hơn -> cảnh báo
+const float TEMP_THRESHOLD_C      = 28.0;  // nhiệt độ cao hơn -> cảnh báo
 
 // ---------- Đối tượng cảm biến ----------
 Adafruit_AHTX0 aht;
