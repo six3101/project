@@ -19,7 +19,7 @@ const int LED_RED    = 26;
 const int LED_YELLOW = 27;
 
 // ---------- Ngưỡng cảnh báo ----------
-const float DISTANCE_THRESHOLD_CM = 15.0;  // vật thể gần hơn -> cảnh báo (giữ theo dev)
+const float DISTANCE_THRESHOLD_CM = 20.0;  // vật thể gần hơn -> cảnh báo (revert dev)
 const float TEMP_THRESHOLD_C      = 28.0;  // nhiệt độ cao hơn -> cảnh báo (giữ theo dev_a)
 
 // ---------- Đối tượng cảm biến ----------
